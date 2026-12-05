@@ -13,9 +13,9 @@ I have been very interested in hardware and specifically in DRONES like i love d
 1. Can show data of more than one drones connected!
 2. Shows different types of data like
    - Gps location
-   -Speed
-   -Altitude
-   -FLight Time
+   - Speed
+   - Altitude
+   - FLight Time
 adding more soon...
 
 CHeck it out here ( if u want to lol ) - https://flight-deck-sim-41mq.vercel.app/
