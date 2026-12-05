@@ -16,7 +16,7 @@ I have been very interested in hardware and specifically in DRONES like i love d
    - Speed
    - Altitude
    - FLight Time
-adding more soon...
+   - adding more soon...
 
 CHeck it out here ( if u want to lol ) - https://flight-deck-sim-41mq.vercel.app/
 
